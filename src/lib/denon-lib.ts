@@ -76,7 +76,7 @@ export class DenonLib {
         brand: 'Denon',
         model: status.model || 'AVR',
       };
-    } catch (error) {
+    } catch {
       return {
         brand: 'Denon',
         model: 'AVR',

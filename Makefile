@@ -26,10 +26,10 @@ dev: ## Watch mode (recompile on change)
 # ── Quality ───────────────────────────────────────────────────────────────────
 
 lint: ## Run ESLint
-	npx eslint src/ --ext .ts
+	npx eslint src/
 
 lint-fix: ## Run ESLint with auto-fix
-	npx eslint src/ --ext .ts --fix
+	npx eslint src/ --fix
 
 test: ## Run tests once
 	npm test
